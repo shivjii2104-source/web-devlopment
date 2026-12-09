@@ -1,0 +1,284 @@
+/* ===== Basic reset ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f2f2f2;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+/* ===== Navigation ===== */
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 5px 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: yellow;
+  text-decoration: underline;
+}
+
+/* ===== Main content ===== */
+main {
+  width: 80%;
+  margin: 20px auto;
+}
+
+section {
+  background-color: white;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+}
+
+h2 {
+  color: #1e3a8a;
+  border-bottom: 2px solid #1e3a8a;
+  padding-bottom: 5px;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #999999;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #eeeeee;
+}
+
+/* ===== Form ===== */
+input, select, textarea {
+  padding: 6px;
+  font-size: 16px;
+  border: 1px solid #888888;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3b5bdb;
+}
+
+#errorMsg {
+  color: red;
+  font-weight: bold;
+}
+
+#successMsg {
+  color: green;
+  font-weight: bold;
+}
+
+/* ===== Project cards (made by JS) ===== */
+.card {
+  border: 1px solid #1e3a8a;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #eef2ff;
+}
+
+.card h3 {
+  margin: 0 0 5px 0;
+}
+
+/* ===== Saved messages ===== */
+#messageList li {
+  margin-bottom: 8px;
+}
+
+.deleteBtn {
+  background-color: crimson;
+  padding: 3px 8px;
+  font-size: 13px;
+  margin-left: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ===== Dark mode (class added by JS) ===== */
+body.dark {
+  background-color: #121212;
+  color: #eeeeee;
+}
+
+body.dark section {
+  background-color: #1f1f1f;
+  border-color: #444444;
+}
+
+body.dark h2 {
+  color: #8ab4ff;
+  border-bottom-color: #8ab4ff;
+}
+
+body.dark .card {
+  background-color: #2a2a3a;
+}
+
+body.dark tr:nth-child(even) {
+  background-color: #2a2a2a;
+}
+
+/* ===== Small screens ===== */
+@media (max-width: 600px) {
+  main {
+    width: 95%;
+  }
+}
+
+/* ===== Extra styles added for the longer version ===== */
+
+/* Mini tools */
+.tool {
+  border: 1px solid #1e3a8a;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+.tool h3 {
+  margin-top: 0;
+}
+
+.tool input[type="number"] {
+  width: 130px;
+}
+
+#countValue {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e3a8a;
+}
+
+#calcResult {
+  font-weight: bold;
+}
+
+/* To-do list */
+#taskList li {
+  margin-bottom: 6px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Text elements */
+mark {
+  background-color: yellow;
+  padding: 0 3px;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+address {
+  font-style: italic;
+  color: #555555;
+}
+
+figure {
+  margin: 0;
+  padding: 10px;
+  border: 1px dashed #888888;
+}
+
+figcaption {
+  font-weight: bold;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 8px;
+  color: #1e3a8a;
+}
+
+aside {
+  background-color: #fff8c4;
+  border-left: 5px solid orange;
+  padding: 5px 15px;
+  margin-top: 15px;
+}
+
+footer a {
+  color: yellow;
+}
+
+/* Dark mode for the new parts */
+body.dark .tool {
+  border-color: #666666;
+}
+
+body.dark #countValue,
+body.dark dt {
+  color: #8ab4ff;
+}
+
+body.dark aside {
+  background-color: #3a3500;
+  color: #eeeeee;
+}
+
+body.dark address {
+  color: #bbbbbb;
+}

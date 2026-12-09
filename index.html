@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio website of Shiv Pandey, B.Tech AI/ML student at GLA University">
+  <title>Shiv Pandey - My First Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Shiv Pandey</h1>
+    <p>B.Tech AI/ML Student | GLA University</p>
+    <p id="greeting"></p>
+    <p id="today"></p>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#timetable">Timetable</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="themeBtn">Dark Mode</button>
+  </header>
+
+  <main>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am a <strong>first year</strong> student of <em>B.Tech in Artificial Intelligence and Machine Learning</em>.
+      I am learning Web Development and this is my first website made using HTML, CSS and JavaScript.</p>
+
+      <h3>My Goals</h3>
+      <ol>
+        <li>Learn Web Development properly</li>
+        <li>Complete my Azure certification</li>
+        <li>Build AI projects</li>
+      </ol>
+    </section>
+
+    <!-- ===== SKILLS (list is filled by JavaScript) ===== -->
+    <section id="skills">
+      <h2>What I Have Learned</h2>
+      <ul id="skillList"></ul>
+      <p>Total topics: <span id="skillCount"></span></p>
+    </section>
+
+    <!-- ===== TIMETABLE (table) ===== -->
+    <section id="timetable">
+      <h2>My Weekly Study Plan</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Subject</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>HTML and CSS</td>
+            <td>6 PM - 8 PM</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>JavaScript</td>
+            <td>6 PM - 8 PM</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>Physics</td>
+            <td>5 PM - 7 PM</td>
+          </tr>
+          <tr>
+            <td>Sunday</td>
+            <td>Azure (AZ-900)</td>
+            <td>10 AM - 12 PM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== PROJECTS (filled by JavaScript) ===== -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div id="projectBox"></div>
+    </section>
+
+    <!-- ===== CONTACT FORM ===== -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <form id="contactForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" placeholder="Your age">
+        <br><br>
+
+        <label for="topic">Topic:</label>
+        <select id="topic">
+          <option value="">-- Select --</option>
+          <option value="Feedback">Feedback</option>
+          <option value="Question">Question</option>
+          <option value="Collaboration">Collaboration</option>
+        </select>
+        <br><br>
+
+        <label for="message">Message:</label>
+        <br>
+        <textarea id="message" rows="4" cols="40" placeholder="Write your message"></textarea>
+        <br><br>
+
+        <input type="checkbox" id="agree">
+        <label for="agree">I agree to the terms</label>
+        <br><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <p id="errorMsg"></p>
+      <p id="successMsg"></p>
+
+      <h3>Saved Messages</h3>
+      <ul id="messageList"></ul>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>Made by Shiv Pandey | GLA University | 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
